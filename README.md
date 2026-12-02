@@ -44,24 +44,24 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 <td><img src="./out/dracula/stats.svg" alt="stats" /></td>
 </tr>
 <tr>
-<td><img src="./out/dracula/outside-prs.svg" alt="outside PRs" /></td>
-<td><img src="./out/dracula/top-commit-repos.svg" alt="top repos by commits" /></td>
-</tr>
-<tr>
 <td><img src="./out/dracula/languages-by-size.svg" alt="languages by code size" /></td>
-<td><img src="./out/dracula/most-commit-language.svg" alt="top languages by commits" /></td>
+<td><img src="./out/dracula/most-commit-language.svg" alt="languages by commits" /></td>
 </tr>
 <tr>
 <td><img src="./out/dracula/contributions-heatmap.svg" alt="contributions heatmap" /></td>
 <td><img src="./out/dracula/contributions-by-year.svg" alt="contributions by year" /></td>
 </tr>
 <tr>
-<td><img src="./out/dracula/punch-card.svg" alt="punch card" /></td>
-<td><img src="./out/dracula/records.svg" alt="records" /></td>
+<td><img src="./out/dracula/top-commit-repos.svg" alt="top repos by commits" /></td>
+<td><img src="./out/dracula/top-starred-repos.svg" alt="top starred repos" /></td>
 </tr>
 <tr>
+<td><img src="./out/dracula/outside-prs.svg" alt="outside PRs" /></td>
 <td><img src="./out/dracula/streak.svg" alt="streak" /></td>
-<td><img src="./out/dracula/top-starred-repos.svg" alt="top starred repos" /></td>
+</tr>
+<tr>
+<td><img src="./out/dracula/punch-card.svg" alt="punch card" /></td>
+<td><img src="./out/dracula/records.svg" alt="contribution records" /></td>
 </tr>
 </table>
 
