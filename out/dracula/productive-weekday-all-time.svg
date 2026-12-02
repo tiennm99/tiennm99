@@ -13,18 +13,18 @@
   <line x1="31" y1="45" x2="35" y2="45" stroke="#6272a4"/>
   <text x="29" y="48" font-size="10" fill="#6272a4" text-anchor="end">2k</text>
   <line x1="35" y1="155" x2="325" y2="155" stroke="#6272a4"/>
-  <rect x="35.00" y="57.92" width="36.29" height="97.08" rx="2" fill="#7963a1"><title>Mon — 1765 commits</title></rect>
+  <rect x="35.00" y="56.55" width="36.29" height="98.45" rx="2" fill="#7963a1"><title>Mon — 1790 commits</title></rect>
   <text x="53.14" y="169" font-size="10" fill="#6272a4" text-anchor="middle">Mon</text>
-  <rect x="77.29" y="51.27" width="36.29" height="103.73" rx="2" fill="#bd93f9"><title>Tue — 1886 commits</title></rect>
+  <rect x="77.29" y="49.07" width="36.29" height="105.93" rx="2" fill="#bd93f9"><title>Tue — 1926 commits</title></rect>
   <text x="95.43" y="169" font-size="10" fill="#6272a4" text-anchor="middle">Tue</text>
-  <rect x="119.57" y="84.82" width="36.29" height="70.18" rx="2" fill="#7963a1"><title>Wed — 1276 commits</title></rect>
+  <rect x="119.57" y="81.03" width="36.29" height="73.97" rx="2" fill="#7963a1"><title>Wed — 1345 commits</title></rect>
   <text x="137.71" y="169" font-size="10" fill="#6272a4" text-anchor="middle">Wed</text>
   <rect x="161.86" y="83.06" width="36.29" height="71.94" rx="2" fill="#7963a1"><title>Thu — 1308 commits</title></rect>
   <text x="180.00" y="169" font-size="10" fill="#6272a4" text-anchor="middle">Thu</text>
-  <rect x="204.14" y="96.65" width="36.29" height="58.35" rx="2" fill="#7963a1"><title>Fri — 1061 commits</title></rect>
+  <rect x="204.14" y="92.41" width="36.29" height="62.59" rx="2" fill="#7963a1"><title>Fri — 1138 commits</title></rect>
   <text x="222.29" y="169" font-size="10" fill="#6272a4" text-anchor="middle">Fri</text>
-  <rect x="246.43" y="65.57" width="36.29" height="89.43" rx="2" fill="#7963a1"><title>Sat — 1626 commits</title></rect>
+  <rect x="246.43" y="51.33" width="36.29" height="103.67" rx="2" fill="#7963a1"><title>Sat — 1885 commits</title></rect>
   <text x="264.57" y="169" font-size="10" fill="#6272a4" text-anchor="middle">Sat</text>
-  <rect x="288.71" y="78.00" width="36.29" height="77.00" rx="2" fill="#7963a1"><title>Sun — 1400 commits</title></rect>
+  <rect x="288.71" y="76.79" width="36.29" height="78.21" rx="2" fill="#7963a1"><title>Sun — 1422 commits</title></rect>
   <text x="306.86" y="169" font-size="10" fill="#6272a4" text-anchor="middle">Sun</text>
 </svg>
