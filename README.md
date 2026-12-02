@@ -57,15 +57,11 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 </tr>
 <tr>
 <td><img src="./out/dracula/punch-card.svg" alt="punch card" /></td>
-<td><img src="./out/dracula/productive-time.svg" alt="productive time" /></td>
-</tr>
-<tr>
 <td><img src="./out/dracula/records.svg" alt="records" /></td>
-<td><img src="./out/dracula/streak.svg" alt="streak" /></td>
 </tr>
 <tr>
+<td><img src="./out/dracula/streak.svg" alt="streak" /></td>
 <td><img src="./out/dracula/top-starred-repos.svg" alt="top starred repos" /></td>
-<td></td>
 </tr>
 </table>
 

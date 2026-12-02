@@ -13,13 +13,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: tiennm99/ghglance@v1
+      - uses: tiennm99/ghglance@v2
         with:
           user: ${{ github.repository_owner }}
           token: ${{ secrets.GHGLANCE_TOKEN || github.token }}
           out: out
           themes: dracula
-          tz: Asia/Saigon
+          tz: Asia/Ho_Chi_Minh
           start_of_week: monday
           top_repos: "0"
           commits_per_repo: "0"
