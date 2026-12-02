@@ -57,7 +57,7 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 <a href="https://github.com/tiennm99?tab=repositories&amp;sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/top-starred-repos.svg"><img src="./out/github/top-starred-repos.svg" alt="top starred repos"></picture></a>
 </p>
 <p align="center">
-<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Atiennm99+-user%3Atiennm99+-user%3Asurvival2d+-user%3Abkfcduchoa+-user%3Angamtheproject+-user%3Atienthieusac+-user%3Atiennm99dev+-user%3Amitiapps+-user%3Agamesrebirth&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/outside-prs.svg"><img src="./out/github/outside-prs.svg" alt="outside PRs"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Atiennm99+-user%3Atiennm99+-user%3Asurvival2d+-user%3Abkfcduchoa+-user%3Angamtheproject+-user%3Atiennm99dev&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/outside-prs.svg"><img src="./out/github/outside-prs.svg" alt="outside PRs"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/streak.svg"><img src="./out/github/streak.svg" alt="streak"></picture>
 </p>
 <p align="center">
