@@ -35,36 +35,36 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 
 ## Stats
 
-<div align="center">
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/profile-details.svg"><img src="./out/github/profile-details.svg" alt="profile"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/stats.svg"><img src="./out/github/stats.svg" alt="stats"></picture>
+</p>
 
-<table>
-<tr>
-<td><img src="./out/dracula/profile-details.svg" alt="profile" /></td>
-<td><img src="./out/dracula/stats.svg" alt="stats" /></td>
-</tr>
-<tr>
-<td><img src="./out/dracula/languages-by-size.svg" alt="languages by code size" /></td>
-<td><img src="./out/dracula/most-commit-language.svg" alt="languages by commits" /></td>
-</tr>
-<tr>
-<td><img src="./out/dracula/contributions-heatmap.svg" alt="contributions heatmap" /></td>
-<td><img src="./out/dracula/contributions-by-year.svg" alt="contributions by year" /></td>
-</tr>
-<tr>
-<td><img src="./out/dracula/top-commit-repos.svg" alt="top repos by commits" /></td>
-<td><img src="./out/dracula/top-starred-repos.svg" alt="top starred repos" /></td>
-</tr>
-<tr>
-<td><img src="./out/dracula/outside-prs.svg" alt="outside PRs" /></td>
-<td><img src="./out/dracula/streak.svg" alt="streak" /></td>
-</tr>
-<tr>
-<td><img src="./out/dracula/punch-card.svg" alt="punch card" /></td>
-<td><img src="./out/dracula/records.svg" alt="contribution records" /></td>
-</tr>
-</table>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/languages-by-size.svg"><img src="./out/github/languages-by-size.svg" alt="languages by code size"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/most-commit-language.svg"><img src="./out/github/most-commit-language.svg" alt="languages by commits"></picture>
+</p>
 
-</div>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/contributions-heatmap.svg"><img src="./out/github/contributions-heatmap.svg" alt="contributions heatmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/contributions-by-year.svg"><img src="./out/github/contributions-by-year.svg" alt="contributions by year"></picture>
+</p>
+
+<details>
+<summary>More stats</summary>
+<p align="center">
+<a href="https://github.com/tiennm99?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/top-commit-repos.svg"><img src="./out/github/top-commit-repos.svg" alt="top repos by commits"></picture></a>
+<a href="https://github.com/tiennm99?tab=repositories&amp;sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/top-starred-repos.svg"><img src="./out/github/top-starred-repos.svg" alt="top starred repos"></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Atiennm99+-user%3Atiennm99+-user%3Asurvival2d+-user%3Abkfcduchoa+-user%3Angamtheproject+-user%3Atienthieusac+-user%3Atiennm99dev+-user%3Amitiapps+-user%3Agamesrebirth&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/outside-prs.svg"><img src="./out/github/outside-prs.svg" alt="outside PRs"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/streak.svg"><img src="./out/github/streak.svg" alt="streak"></picture>
+</p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/punch-card.svg"><img src="./out/github/punch-card.svg" alt="punch card"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/records.svg"><img src="./out/github/records.svg" alt="contribution records"></picture>
+</p>
+</details>
 
 <div align="right">
 

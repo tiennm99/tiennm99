@@ -18,7 +18,7 @@ jobs:
           user: ${{ github.repository_owner }}
           token: ${{ secrets.GHGLANCE_TOKEN || github.token }}
           out: out
-          themes: dracula
+          themes: dracula,github
           tz: Asia/Ho_Chi_Minh
           start_of_week: monday
           top_repos: "0"
