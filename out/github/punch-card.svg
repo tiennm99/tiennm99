@@ -2,8 +2,8 @@
   <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#ffffff" stroke="#e4e2e2" stroke-opacity="1.00"/>
   <text x="20" y="30" font-size="15" font-weight="600" fill="#0366d6">Punch Card (last year, UTC+7)</text>
   <text x="34" y="52" font-size="10" fill="#586069" text-anchor="end">Mon</text>
-  <circle cx="42" cy="48" r="3.42" fill="#40c463"><title>Mon 00:00 — 60</title></circle>
-  <circle cx="54" cy="48" r="2.86" fill="#40c463"><title>Mon 01:00 — 42</title></circle>
+  <circle cx="42" cy="48" r="3.45" fill="#40c463"><title>Mon 00:00 — 61</title></circle>
+  <circle cx="54" cy="48" r="2.96" fill="#40c463"><title>Mon 01:00 — 45</title></circle>
   <circle cx="66" cy="48" r="1.98" fill="#40c463"><title>Mon 02:00 — 20</title></circle>
   <circle cx="78" cy="48" r="1.82" fill="#40c463"><title>Mon 03:00 — 17</title></circle>
   <circle cx="90" cy="48" r="2.02" fill="#40c463"><title>Mon 04:00 — 21</title></circle>
@@ -141,19 +141,19 @@
   <circle cx="174" cy="133" r="4.21" fill="#40c463"><title>Sat 11:00 — 91</title></circle>
   <circle cx="186" cy="133" r="4.53" fill="#40c463"><title>Sat 12:00 — 105</title></circle>
   <circle cx="198" cy="133" r="4.70" fill="#40c463"><title>Sat 13:00 — 113</title></circle>
-  <circle cx="210" cy="133" r="4.14" fill="#40c463"><title>Sat 14:00 — 88</title></circle>
+  <circle cx="210" cy="133" r="4.12" fill="#40c463"><title>Sat 14:00 — 87</title></circle>
   <circle cx="222" cy="133" r="4.37" fill="#40c463"><title>Sat 15:00 — 98</title></circle>
-  <circle cx="234" cy="133" r="3.45" fill="#40c463"><title>Sat 16:00 — 61</title></circle>
-  <circle cx="246" cy="133" r="3.83" fill="#40c463"><title>Sat 17:00 — 75</title></circle>
+  <circle cx="234" cy="133" r="3.39" fill="#40c463"><title>Sat 16:00 — 59</title></circle>
+  <circle cx="246" cy="133" r="3.72" fill="#40c463"><title>Sat 17:00 — 71</title></circle>
   <circle cx="258" cy="133" r="3.45" fill="#40c463"><title>Sat 18:00 — 61</title></circle>
   <circle cx="270" cy="133" r="3.12" fill="#40c463"><title>Sat 19:00 — 50</title></circle>
   <circle cx="282" cy="133" r="3.36" fill="#40c463"><title>Sat 20:00 — 58</title></circle>
-  <circle cx="294" cy="133" r="4.14" fill="#40c463"><title>Sat 21:00 — 88</title></circle>
-  <circle cx="306" cy="133" r="3.98" fill="#40c463"><title>Sat 22:00 — 81</title></circle>
-  <circle cx="318" cy="133" r="3.48" fill="#40c463"><title>Sat 23:00 — 62</title></circle>
+  <circle cx="294" cy="133" r="4.12" fill="#40c463"><title>Sat 21:00 — 87</title></circle>
+  <circle cx="306" cy="133" r="3.85" fill="#40c463"><title>Sat 22:00 — 76</title></circle>
+  <circle cx="318" cy="133" r="3.45" fill="#40c463"><title>Sat 23:00 — 61</title></circle>
   <text x="34" y="154" font-size="10" fill="#586069" text-anchor="end">Sun</text>
   <circle cx="42" cy="150" r="3.39" fill="#40c463"><title>Sun 00:00 — 59</title></circle>
-  <circle cx="54" cy="150" r="1.87" fill="#40c463"><title>Sun 01:00 — 18</title></circle>
+  <circle cx="54" cy="150" r="1.77" fill="#40c463"><title>Sun 01:00 — 16</title></circle>
   <circle cx="66" cy="150" r="2.96" fill="#40c463"><title>Sun 02:00 — 45</title></circle>
   <circle cx="78" cy="150" r="2.21" fill="#40c463"><title>Sun 03:00 — 25</title></circle>
   <circle cx="90" cy="150" r="1" fill="#586069" fill-opacity="0.35"/>
@@ -161,19 +161,19 @@
   <circle cx="114" cy="150" r="1.50" fill="#40c463"><title>Sun 06:00 — 4</title></circle>
   <circle cx="126" cy="150" r="1.50" fill="#40c463"><title>Sun 07:00 — 4</title></circle>
   <circle cx="138" cy="150" r="2.21" fill="#40c463"><title>Sun 08:00 — 25</title></circle>
-  <circle cx="150" cy="150" r="3.56" fill="#40c463"><title>Sun 09:00 — 65</title></circle>
-  <circle cx="162" cy="150" r="3.36" fill="#40c463"><title>Sun 10:00 — 58</title></circle>
+  <circle cx="150" cy="150" r="3.59" fill="#40c463"><title>Sun 09:00 — 66</title></circle>
+  <circle cx="162" cy="150" r="3.48" fill="#40c463"><title>Sun 10:00 — 62</title></circle>
   <circle cx="174" cy="150" r="2.96" fill="#40c463"><title>Sun 11:00 — 45</title></circle>
   <circle cx="186" cy="150" r="3.90" fill="#40c463"><title>Sun 12:00 — 78</title></circle>
   <circle cx="198" cy="150" r="2.86" fill="#40c463"><title>Sun 13:00 — 42</title></circle>
   <circle cx="210" cy="150" r="2.38" fill="#40c463"><title>Sun 14:00 — 29</title></circle>
-  <circle cx="222" cy="150" r="2.65" fill="#40c463"><title>Sun 15:00 — 36</title></circle>
-  <circle cx="234" cy="150" r="2.61" fill="#40c463"><title>Sun 16:00 — 35</title></circle>
+  <circle cx="222" cy="150" r="2.76" fill="#40c463"><title>Sun 15:00 — 39</title></circle>
+  <circle cx="234" cy="150" r="2.72" fill="#40c463"><title>Sun 16:00 — 38</title></circle>
   <circle cx="246" cy="150" r="2.54" fill="#40c463"><title>Sun 17:00 — 33</title></circle>
   <circle cx="258" cy="150" r="2.58" fill="#40c463"><title>Sun 18:00 — 34</title></circle>
-  <circle cx="270" cy="150" r="3.59" fill="#40c463"><title>Sun 19:00 — 66</title></circle>
-  <circle cx="282" cy="150" r="3.31" fill="#40c463"><title>Sun 20:00 — 56</title></circle>
-  <circle cx="294" cy="150" r="3.51" fill="#40c463"><title>Sun 21:00 — 63</title></circle>
+  <circle cx="270" cy="150" r="3.62" fill="#40c463"><title>Sun 19:00 — 67</title></circle>
+  <circle cx="282" cy="150" r="3.36" fill="#40c463"><title>Sun 20:00 — 58</title></circle>
+  <circle cx="294" cy="150" r="3.53" fill="#40c463"><title>Sun 21:00 — 64</title></circle>
   <circle cx="306" cy="150" r="4.28" fill="#40c463"><title>Sun 22:00 — 94</title></circle>
   <circle cx="318" cy="150" r="4.24" fill="#40c463"><title>Sun 23:00 — 92</title></circle>
   <text x="42" y="169" font-size="10" fill="#586069" text-anchor="middle">0</text>
