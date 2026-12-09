@@ -23,8 +23,8 @@
   <circle cx="258" cy="48" r="3.34" fill="#40c463"><title>Mon 18:00 — 59</title></circle>
   <circle cx="270" cy="48" r="2.57" fill="#40c463"><title>Mon 19:00 — 35</title></circle>
   <circle cx="282" cy="48" r="4.48" fill="#40c463"><title>Mon 20:00 — 106</title></circle>
-  <circle cx="294" cy="48" r="4.15" fill="#40c463"><title>Mon 21:00 — 91</title></circle>
-  <circle cx="306" cy="48" r="3.99" fill="#40c463"><title>Mon 22:00 — 84</title></circle>
+  <circle cx="294" cy="48" r="4.12" fill="#40c463"><title>Mon 21:00 — 90</title></circle>
+  <circle cx="306" cy="48" r="3.96" fill="#40c463"><title>Mon 22:00 — 83</title></circle>
   <circle cx="318" cy="48" r="2.54" fill="#40c463"><title>Mon 23:00 — 34</title></circle>
   <text x="34" y="69" font-size="10" fill="#586069" text-anchor="end">Tue</text>
   <circle cx="42" cy="65" r="2.82" fill="#40c463"><title>Tue 00:00 — 42</title></circle>
@@ -39,16 +39,16 @@
   <circle cx="150" cy="65" r="4.03" fill="#40c463"><title>Tue 09:00 — 86</title></circle>
   <circle cx="162" cy="65" r="4.43" fill="#40c463"><title>Tue 10:00 — 104</title></circle>
   <circle cx="174" cy="65" r="4.68" fill="#40c463"><title>Tue 11:00 — 116</title></circle>
-  <circle cx="186" cy="65" r="3.66" fill="#40c463"><title>Tue 12:00 — 71</title></circle>
-  <circle cx="198" cy="65" r="4.08" fill="#40c463"><title>Tue 13:00 — 88</title></circle>
-  <circle cx="210" cy="65" r="3.84" fill="#40c463"><title>Tue 14:00 — 78</title></circle>
-  <circle cx="222" cy="65" r="4.06" fill="#40c463"><title>Tue 15:00 — 87</title></circle>
-  <circle cx="234" cy="65" r="3.91" fill="#40c463"><title>Tue 16:00 — 81</title></circle>
-  <circle cx="246" cy="65" r="4.37" fill="#40c463"><title>Tue 17:00 — 101</title></circle>
-  <circle cx="258" cy="65" r="2.95" fill="#40c463"><title>Tue 18:00 — 46</title></circle>
-  <circle cx="270" cy="65" r="2.26" fill="#40c463"><title>Tue 19:00 — 27</title></circle>
-  <circle cx="282" cy="65" r="3.96" fill="#40c463"><title>Tue 20:00 — 83</title></circle>
-  <circle cx="294" cy="65" r="5.24" fill="#40c463"><title>Tue 21:00 — 145</title></circle>
+  <circle cx="186" cy="65" r="3.69" fill="#40c463"><title>Tue 12:00 — 72</title></circle>
+  <circle cx="198" cy="65" r="4.24" fill="#40c463"><title>Tue 13:00 — 95</title></circle>
+  <circle cx="210" cy="65" r="3.94" fill="#40c463"><title>Tue 14:00 — 82</title></circle>
+  <circle cx="222" cy="65" r="4.50" fill="#40c463"><title>Tue 15:00 — 107</title></circle>
+  <circle cx="234" cy="65" r="3.96" fill="#40c463"><title>Tue 16:00 — 83</title></circle>
+  <circle cx="246" cy="65" r="4.56" fill="#40c463"><title>Tue 17:00 — 110</title></circle>
+  <circle cx="258" cy="65" r="3.07" fill="#40c463"><title>Tue 18:00 — 50</title></circle>
+  <circle cx="270" cy="65" r="2.42" fill="#40c463"><title>Tue 19:00 — 31</title></circle>
+  <circle cx="282" cy="65" r="4.10" fill="#40c463"><title>Tue 20:00 — 89</title></circle>
+  <circle cx="294" cy="65" r="5.25" fill="#40c463"><title>Tue 21:00 — 146</title></circle>
   <circle cx="306" cy="65" r="4.26" fill="#40c463"><title>Tue 22:00 — 96</title></circle>
   <circle cx="318" cy="65" r="4.19" fill="#40c463"><title>Tue 23:00 — 93</title></circle>
   <text x="34" y="86" font-size="10" fill="#586069" text-anchor="end">Wed</text>
@@ -58,8 +58,8 @@
   <circle cx="78" cy="82" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="90" cy="82" r="1" fill="#586069" fill-opacity="0.35"/>
   <circle cx="102" cy="82" r="1.50" fill="#40c463"><title>Wed 05:00 — 4</title></circle>
-  <circle cx="114" cy="82" r="1.50" fill="#40c463"><title>Wed 06:00 — 7</title></circle>
-  <circle cx="126" cy="82" r="1.50" fill="#40c463"><title>Wed 07:00 — 4</title></circle>
+  <circle cx="114" cy="82" r="1.50" fill="#40c463"><title>Wed 06:00 — 8</title></circle>
+  <circle cx="126" cy="82" r="1.50" fill="#40c463"><title>Wed 07:00 — 6</title></circle>
   <circle cx="138" cy="82" r="1.51" fill="#40c463"><title>Wed 08:00 — 12</title></circle>
   <circle cx="150" cy="82" r="3.96" fill="#40c463"><title>Wed 09:00 — 83</title></circle>
   <circle cx="162" cy="82" r="4.62" fill="#40c463"><title>Wed 10:00 — 113</title></circle>
