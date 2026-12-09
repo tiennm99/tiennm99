@@ -26,6 +26,8 @@ jobs:
           include_forks: "true"
           include_private: "true"
           include_org_repos: "false"
+          strict: "true"
+          author_date: "true"
           commit_changes: "true"
           commit_message: "chore: refresh ghglance cards"
           commit_branch: ""
