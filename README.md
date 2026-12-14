@@ -1,6 +1,6 @@
 <div align="center">
 
-# [TienNM99](https://tiennm99.github.io)
+# [TienNM99](https://miti99.com)
 
 </div>
 
@@ -10,17 +10,29 @@
 
 I am a passionate developer who believes in the magic of code. I enjoy turning complex problems into elegant solutions and bringing ideas to life through the art of programming.
 
+- Backend developer, mostly Java, with Go and JavaScript for side projects.
+- I self-host my own tools and services, and contribute fixes to the open-source projects I use.
+
 My favorite username — `miti99` — is a creative fusion of my Vietnamese name "Nguyễn Minh Tiến" and my birth year, 1999[^username]. It represents both my identity and my journey in the tech world.
 
 ## Links
 
 <div align="center">
 
-[![Blog](https://custom-icon-badges.demolab.com/badge/Blog-f48120?style=for-the-badge&logoSource=feathe&logo=home&logoColor=white)](https://tiennm99.github.io/)
+[![Blog](https://custom-icon-badges.demolab.com/badge/Blog-f48120?style=for-the-badge&logoSource=feather&logo=home&logoColor=white)](https://miti99.com/)
 [![Pdf CV](https://custom-icon-badges.demolab.com/badge/Pdf_CV-f40f02?style=for-the-badge&logoSource=feather&logo=file-text&logoColor=white)](https://tiennm99.github.io/cv/miti99.pdf)
 [![Web CV](https://custom-icon-badges.demolab.com/badge/Web_CV-211f1f?style=for-the-badge&logoSource=feather&logo=github&logoColor=white)](https://tiennm99.github.io/cv)
 
 </div>
+
+## Projects
+
+- [ghglance](https://github.com/tiennm99/ghglance): the GitHub profile cards below
+- [noitu](https://github.com/tiennm99/noitu): Vietnamese word-chain game, Go server and SvelteKit
+- [loldle](https://github.com/tiennm99/loldle): League of Legends daily champion guessing game
+- [vngeoguessr](https://github.com/tiennm99/vngeoguessr): location guessing game for Vietnam
+- [genshin-repository](https://github.com/tiennm99/genshin-repository): Genshin Impact download links, updated daily
+- [claude-code-routine-trigger](https://github.com/tiennm99/claude-code-routine-trigger): fire Claude Code routines on a schedule
 
 ## Contact
 
@@ -57,7 +69,7 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 <a href="https://github.com/tiennm99?tab=repositories&amp;sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/top-starred-repos.svg"><img src="./out/github/top-starred-repos.svg" alt="top starred repos"></picture></a>
 </p>
 <p align="center">
-<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Atiennm99+-user%3Atiennm99+-user%3Asurvival2d+-user%3Abkfcduchoa+-user%3Angamtheproject+-user%3Atiennm99dev&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/outside-prs.svg"><img src="./out/github/outside-prs.svg" alt="outside PRs"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Atiennm99+-user%3Atiennm99&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/outside-prs.svg"><img src="./out/github/outside-prs.svg" alt="outside PRs"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/streak.svg"><img src="./out/github/streak.svg" alt="streak"></picture>
 </p>
 <p align="center">
