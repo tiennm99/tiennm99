@@ -2,24 +2,24 @@
   <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#282a36" stroke="#282a36" stroke-opacity="1.00"/>
   <text x="20" y="30" font-size="15" font-weight="600" fill="#ff79c6">Languages by Code Size</text>
   <rect x="20" y="47" width="10" height="10" fill="#f1e05a" stroke="#282a36" stroke-width="1"/>
-  <text x="36" y="55" font-size="11" fill="#ffb86c">JavaScript 40%</text>
-  <rect x="20" y="67" width="10" height="10" fill="#00ADD8" stroke="#282a36" stroke-width="1"/>
-  <text x="36" y="75" font-size="11" fill="#ffb86c">Go 31%</text>
-  <rect x="20" y="87" width="10" height="10" fill="#ff3e00" stroke="#282a36" stroke-width="1"/>
-  <text x="36" y="95" font-size="11" fill="#ffb86c">Svelte 7%</text>
+  <text x="36" y="55" font-size="11" fill="#ffb86c">JavaScript 63%</text>
+  <rect x="20" y="67" width="10" height="10" fill="#ff3e00" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="75" font-size="11" fill="#ffb86c">Svelte 18%</text>
+  <rect x="20" y="87" width="10" height="10" fill="#00ADD8" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="95" font-size="11" fill="#ffb86c">Go 14%</text>
   <rect x="20" y="107" width="10" height="10" fill="#3572A5" stroke="#282a36" stroke-width="1"/>
-  <text x="36" y="115" font-size="11" fill="#ffb86c">Python 5%</text>
-  <rect x="20" y="127" width="10" height="10" fill="#dea584" stroke="#282a36" stroke-width="1"/>
-  <text x="36" y="135" font-size="11" fill="#ffb86c">Rust 5%</text>
-  <rect x="20" y="147" width="10" height="10" fill="#f34b7d" stroke="#282a36" stroke-width="1"/>
-  <text x="36" y="155" font-size="11" fill="#ffb86c">C++ 3%</text>
+  <text x="36" y="115" font-size="11" fill="#ffb86c">Python 1%</text>
+  <rect x="20" y="127" width="10" height="10" fill="#e34c26" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="135" font-size="11" fill="#ffb86c">HTML 1%</text>
+  <rect x="20" y="147" width="10" height="10" fill="#dea584" stroke="#282a36" stroke-width="1"/>
+  <text x="36" y="155" font-size="11" fill="#ffb86c">Rust &lt;1%</text>
   <rect x="20" y="167" width="10" height="10" fill="#6272a4" stroke="#282a36" stroke-width="1"/>
-  <text x="36" y="175" font-size="11" fill="#ffb86c">Other 10%</text>
-  <path d="M250.00,55.00 A55.00,55.00 0 0 1 283.61,153.53 L268.33,133.75 A30.00,30.00 0 0 0 250.00,80.00 Z" fill="#f1e05a" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M283.61,153.53 A55.00,55.00 0 0 1 196.75,123.75 L220.95,117.50 A30.00,30.00 0 0 0 268.33,133.75 Z" fill="#00ADD8" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M196.75,123.75 A55.00,55.00 0 0 1 195.86,100.33 L220.47,104.73 A30.00,30.00 0 0 0 220.95,117.50 Z" fill="#ff3e00" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M195.86,100.33 A55.00,55.00 0 0 1 201.35,84.35 L223.46,96.01 A30.00,30.00 0 0 0 220.47,104.73 Z" fill="#3572A5" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M201.35,84.35 A55.00,55.00 0 0 1 210.48,71.75 L228.44,89.14 A30.00,30.00 0 0 0 223.46,96.01 Z" fill="#dea584" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M210.48,71.75 A55.00,55.00 0 0 1 218.19,65.13 L232.65,85.53 A30.00,30.00 0 0 0 228.44,89.14 Z" fill="#f34b7d" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M218.19,65.13 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 232.65,85.53 Z" fill="#6272a4" stroke="#282a36" stroke-width="1.5"/>
+  <text x="36" y="175" font-size="11" fill="#ffb86c">Other 2%</text>
+  <path d="M250.00,55.00 A55.00,55.00 0 1 1 209.32,147.02 L227.81,130.19 A30.00,30.00 0 1 0 250.00,80.00 Z" fill="#f1e05a" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M209.32,147.02 A55.00,55.00 0 0 1 198.67,90.24 L222.00,99.22 A30.00,30.00 0 0 0 227.81,130.19 Z" fill="#ff3e00" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M198.67,90.24 A55.00,55.00 0 0 1 231.01,58.38 L239.64,81.84 A30.00,30.00 0 0 0 222.00,99.22 Z" fill="#00ADD8" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M231.01,58.38 A55.00,55.00 0 0 1 235.81,56.86 L242.26,81.02 A30.00,30.00 0 0 0 239.64,81.84 Z" fill="#3572A5" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M235.81,56.86 A55.00,55.00 0 0 1 239.20,56.07 L244.11,80.58 A30.00,30.00 0 0 0 242.26,81.02 Z" fill="#e34c26" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M239.20,56.07 A55.00,55.00 0 0 1 241.91,55.60 L245.59,80.33 A30.00,30.00 0 0 0 244.11,80.58 Z" fill="#dea584" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M241.91,55.60 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 245.59,80.33 Z" fill="#6272a4" stroke="#282a36" stroke-width="1.5"/>
 </svg>
