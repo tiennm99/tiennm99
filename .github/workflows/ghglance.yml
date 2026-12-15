@@ -30,6 +30,8 @@ jobs:
           include_forks: "true"
           include_private: "true"
           include_org_repos: "false"
+          public_commit_repos: "true"
+          outside_prs_from_forks: "true"
           strict: "true"
           author_date: "true"
           commit_changes: "false"

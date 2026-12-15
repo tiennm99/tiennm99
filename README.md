@@ -65,7 +65,7 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 <details>
 <summary>More stats</summary>
 <p align="center">
-<a href="https://github.com/tiennm99?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/top-commit-repos.svg"><img src="./out/github/top-commit-repos.svg" alt="top repos by commits"></picture></a>
+<a href="https://github.com/tiennm99?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/top-commit-repos.svg"><img src="./out/github/top-commit-repos.svg" alt="top public repos by commits"></picture></a>
 <a href="https://github.com/tiennm99?tab=repositories&amp;sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/top-starred-repos.svg"><img src="./out/github/top-starred-repos.svg" alt="top starred repos"></picture></a>
 </p>
 <p align="center">
