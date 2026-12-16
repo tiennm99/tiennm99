@@ -17,23 +17,13 @@ jobs:
       TIMEZONE: Asia/Ho_Chi_Minh
     steps:
       - uses: actions/checkout@v6
-      - uses: tiennm99/ghglance@v2
+      - uses: tiennm99/ghglance@v3
         with:
-          user: ${{ github.repository_owner }}
           token: ${{ secrets.GHGLANCE_TOKEN || github.token }}
           out: out
           themes: dracula,github
           tz: ${{ env.TIMEZONE }}
           start_of_week: monday
-          top_repos: "0"
-          commits_per_repo: "0"
-          include_forks: "true"
-          include_private: "true"
-          include_org_repos: "false"
-          public_commit_repos: "true"
-          outside_prs_from_forks: "true"
-          strict: "true"
-          author_date: "true"
           commit_changes: "false"
       - name: Stamp README and commit
         run: |
