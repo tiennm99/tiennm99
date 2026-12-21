@@ -13,7 +13,7 @@
   <text x="175" y="95" font-size="12" font-weight="600" fill="#bd93f9" text-anchor="end">7%</text>
   <circle cx="24" cy="111" r="4" fill="#89e051"/>
   <text x="34" y="115" font-size="12" fill="#ffb86c">Shell</text>
-  <text x="175" y="115" font-size="12" font-weight="600" fill="#bd93f9" text-anchor="end">6%</text>
+  <text x="175" y="115" font-size="12" font-weight="600" fill="#bd93f9" text-anchor="end">7%</text>
   <circle cx="24" cy="131" r="4" fill="#e34c26"/>
   <text x="34" y="135" font-size="12" fill="#ffb86c">HTML</text>
   <text x="175" y="135" font-size="12" font-weight="600" fill="#bd93f9" text-anchor="end">4%</text>
@@ -23,11 +23,11 @@
   <circle cx="24" cy="171" r="4" fill="#6272a4"/>
   <text x="34" y="175" font-size="12" fill="#ffb86c">Other</text>
   <text x="175" y="175" font-size="12" font-weight="600" fill="#bd93f9" text-anchor="end">14%</text>
-  <path d="M255.00,56.00 A55.00,55.00 0 0 1 279.20,160.39 L269.08,139.74 A32.00,32.00 0 0 0 255.00,79.00 Z" fill="#f1e05a" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M279.20,160.39 A55.00,55.00 0 0 1 211.47,144.62 L229.67,130.56 A32.00,32.00 0 0 0 269.08,139.74 Z" fill="#00ADD8" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M211.47,144.62 A55.00,55.00 0 0 1 201.46,123.59 L223.85,118.33 A32.00,32.00 0 0 0 229.67,130.56 Z" fill="#ff3e00" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M201.46,123.59 A55.00,55.00 0 0 1 200.81,101.62 L223.47,105.54 A32.00,32.00 0 0 0 223.85,118.33 Z" fill="#89e051" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M200.81,101.62 A55.00,55.00 0 0 1 205.34,87.36 L226.11,97.25 A32.00,32.00 0 0 0 223.47,105.54 Z" fill="#e34c26" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M205.34,87.36 A55.00,55.00 0 0 1 213.29,75.14 L230.73,90.14 A32.00,32.00 0 0 0 226.11,97.25 Z" fill="#3572A5" stroke="#282a36" stroke-width="1.5"/>
-  <path d="M213.29,75.14 A55.00,55.00 0 0 1 255.00,56.00 L255.00,79.00 A32.00,32.00 0 0 0 230.73,90.14 Z" fill="#6272a4" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M255.00,56.00 A55.00,55.00 0 0 1 279.79,160.10 L269.42,139.56 A32.00,32.00 0 0 0 255.00,79.00 Z" fill="#f1e05a" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M279.79,160.10 A55.00,55.00 0 0 1 211.86,145.11 L229.90,130.85 A32.00,32.00 0 0 0 269.42,139.56 Z" fill="#00ADD8" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M211.86,145.11 A55.00,55.00 0 0 1 201.60,124.18 L223.93,118.67 A32.00,32.00 0 0 0 229.90,130.85 Z" fill="#ff3e00" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M201.60,124.18 A55.00,55.00 0 0 1 200.83,101.46 L223.49,105.45 A32.00,32.00 0 0 0 223.93,118.67 Z" fill="#89e051" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M200.83,101.46 A55.00,55.00 0 0 1 205.41,87.22 L226.15,97.16 A32.00,32.00 0 0 0 223.49,105.45 Z" fill="#e34c26" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M205.41,87.22 A55.00,55.00 0 0 1 213.38,75.05 L230.78,90.08 A32.00,32.00 0 0 0 226.15,97.16 Z" fill="#3572A5" stroke="#282a36" stroke-width="1.5"/>
+  <path d="M213.38,75.05 A55.00,55.00 0 0 1 255.00,56.00 L255.00,79.00 A32.00,32.00 0 0 0 230.78,90.08 Z" fill="#6272a4" stroke="#282a36" stroke-width="1.5"/>
 </svg>
