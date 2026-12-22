@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="44" viewBox="0 0 136 44" role="img" aria-label="PDF CV">
+<!-- Icons: Feather (MIT, feathericons.com); Telegram from Simple Icons (CC0) -->
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b5e"/><stop offset="1" stop-color="#d92d20"/></linearGradient></defs>
+<rect x=".5" y=".5" width="135" height="43" rx="12" fill="#282a36" stroke="#44475a"/>
+<rect x="9" y="8" width="28" height="28" rx="8" fill="url(#g)"/><g transform="translate(15 14) scale(.6667)" fill="none" stroke="#fff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></g>
+<text x="47" y="27" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="15" font-weight="600" fill="#f8f8f2">PDF CV</text>
+</svg>

@@ -17,13 +17,11 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 
 ## Links
 
-<div align="center">
-
-[![Blog](https://custom-icon-badges.demolab.com/badge/Blog-f48120?style=for-the-badge&logoSource=feather&logo=home&logoColor=white)](https://miti99.com/)
-[![Pdf CV](https://custom-icon-badges.demolab.com/badge/Pdf_CV-f40f02?style=for-the-badge&logoSource=feather&logo=file-text&logoColor=white)](https://tiennm99.github.io/cv/miti99.pdf)
-[![Web CV](https://custom-icon-badges.demolab.com/badge/Web_CV-211f1f?style=for-the-badge&logoSource=feather&logo=github&logoColor=white)](https://tiennm99.github.io/cv)
-
-</div>
+<p align="center">
+<a href="https://miti99.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/dark/blog.svg"><img src="./assets/buttons/light/blog.svg" alt="Blog" height="44"></picture></a>
+<a href="https://tiennm99.github.io/cv/miti99.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/dark/pdf-cv.svg"><img src="./assets/buttons/light/pdf-cv.svg" alt="PDF CV" height="44"></picture></a>
+<a href="https://tiennm99.github.io/cv"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/dark/web-cv.svg"><img src="./assets/buttons/light/web-cv.svg" alt="Web CV" height="44"></picture></a>
+</p>
 
 ## Projects
 
@@ -36,14 +34,12 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 
 ## Contact
 
-<div align="center">
-
-[![Outlook](https://custom-icon-badges.demolab.com/badge/Outlook-0072c6?style=for-the-badge&logoSource=feather&logo=mail&logoColor=white)](mailto:tiennm99@outlook.com)
-[![Facebook](https://custom-icon-badges.demolab.com/badge/Facebook-1778f2?style=for-the-badge&logoSource=feather&logo=facebook&logoColor=white)](https://www.facebook.com/tiennm99)
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-006192?style=for-the-badge&logoSource=feather&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miti99/)
-[![Telegram](https://custom-icon-badges.demolab.com/badge/Telegram-0088cc?style=for-the-badge&logoSource=feather&logo=telegram&logoColor=white)](https://t.me/tiennm5)
-
-</div>
+<p align="center">
+<a href="mailto:tiennm99@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/dark/outlook.svg"><img src="./assets/buttons/light/outlook.svg" alt="Outlook" height="44"></picture></a>
+<a href="https://www.facebook.com/tiennm99"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/dark/facebook.svg"><img src="./assets/buttons/light/facebook.svg" alt="Facebook" height="44"></picture></a>
+<a href="https://www.linkedin.com/in/miti99/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/dark/linkedin.svg"><img src="./assets/buttons/light/linkedin.svg" alt="LinkedIn" height="44"></picture></a>
+<a href="https://t.me/tiennm5"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/dark/telegram.svg"><img src="./assets/buttons/light/telegram.svg" alt="Telegram" height="44"></picture></a>
+</p>
 
 ## Stats
 
@@ -60,6 +56,11 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/contributions-heatmap.svg"><img src="./out/github/contributions-heatmap.svg" alt="contributions heatmap"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/contributions-by-year.svg"><img src="./out/github/contributions-by-year.svg" alt="contributions by year"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/recent-focus.svg"><img src="./out/github/recent-focus.svg" alt="recent focus: public repos by commits in the last 12 weeks"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/notable-contributions.svg"><img src="./out/github/notable-contributions.svg" alt="most-starred projects that merged my PRs"></picture>
 </p>
 
 <details>
