@@ -10,8 +10,13 @@
 
 I am a passionate developer who believes in the magic of code. I enjoy turning complex problems into elegant solutions and bringing ideas to life through the art of programming.
 
-- Backend developer, mostly Java, with Go and JavaScript for side projects.
-- I self-host my own tools and services, and contribute fixes to the open-source projects I use.
+- Senior backend engineer. Since 2020 I have built Java servers for real-time multiplayer games, down to concurrency debugging and GC tuning.
+- My side projects are mostly Go and JavaScript: online games, Telegram bots, GitHub Actions and small tools.
+- I self-host my own tools and services, and contribute to the open-source projects I use, such as [Hugo](https://github.com/gohugoio/hugo/pull/15723), [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh/pull/14336), [uutils coreutils](https://github.com/uutils/coreutils/pull/16708), [Redis Insight](https://github.com/redis/RedisInsight/pull/6652) and [Coolify](https://github.com/coollabsio/coolify/pull/10698).
+- Computer Science and Engineering graduate of Ho Chi Minh City University of Technology. My thesis, [Survival2D](https://github.com/survival2d), is a multiplayer battle royale game with a Java and Netty server.
+- I write about software, Linux and self-hosting on [my blog](https://miti99.com), and share good reads in its newsletter.
+
+**I work with:** Java, Go, Kotlin, JavaScript, SQL · Netty, Vert.x, Spring Boot, WebSocket, Protocol Buffers · Redis, Couchbase, MongoDB, Kafka · Docker, Linux, Gradle, GitHub Actions
 
 My favorite username — `miti99` — is a creative fusion of my Vietnamese name "Nguyễn Minh Tiến" and my birth year, 1999[^username]. It represents both my identity and my journey in the tech world.
 
@@ -25,12 +30,14 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 
 ## Projects
 
-- [ghglance](https://github.com/tiennm99/ghglance): the GitHub profile cards below
-- [noitu](https://github.com/tiennm99/noitu): Vietnamese word-chain game, Go server and SvelteKit
-- [loldle](https://github.com/tiennm99/loldle): League of Legends daily champion guessing game
-- [vngeoguessr](https://github.com/tiennm99/vngeoguessr): location guessing game for Vietnam
-- [genshin-repository](https://github.com/tiennm99/genshin-repository): Genshin Impact download links, updated daily
-- [claude-code-routine-trigger](https://github.com/tiennm99/claude-code-routine-trigger): fire Claude Code routines on a schedule
+- [awesome-ai-dev-tools](https://github.com/tiennm99/awesome-ai-dev-tools): top 100 open-source AI coding tools, ranked by stars every day
+- [ghglance](https://github.com/tiennm99/ghglance): GitHub Action that draws the profile cards below
+- [noitu](https://github.com/tiennm99/noitu): Vietnamese word-chain game, Go server and SvelteKit ([play](https://noitu.miti99.dev))
+- [tiennm99bot](https://github.com/tiennm99/tiennm99bot): modular Telegram bot in Go with games, schedules and paper trading ([chat](https://t.me/tiennm99bot))
+- [laisaochodung](https://github.com/tiennm99/laisaochodung): driving game on Vietnamese traffic law ([play](https://tiennm99.github.io/laisaochodung/))
+- [vngeoguessr](https://github.com/tiennm99/vngeoguessr): location guessing game for Vietnam ([play](https://vngeoguessr.vercel.app))
+- [loldle](https://github.com/tiennm99/loldle): League of Legends daily champion guessing game ([play](https://tiennm99.github.io/loldle/))
+- [genshin-repository](https://github.com/tiennm99/genshin-repository): Genshin Impact download links for every version, updated twice a week
 
 ## Contact
 
@@ -70,7 +77,7 @@ My favorite username — `miti99` — is a creative fusion of my Vietnamese name
 <a href="https://github.com/tiennm99?tab=repositories&amp;sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/top-starred-repos.svg"><img src="./out/github/top-starred-repos.svg" alt="top starred repos"></picture></a>
 </p>
 <p align="center">
-<a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Atiennm99+-user%3Atiennm99&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/outside-prs.svg"><img src="./out/github/outside-prs.svg" alt="outside PRs"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Atiennm99+-user%3Atiennm99+-user%3Asurvival2d+-user%3Abkfcduchoa+-user%3Angamtheproject&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/outside-prs.svg"><img src="./out/github/outside-prs.svg" alt="outside PRs"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./out/dracula/streak.svg"><img src="./out/github/streak.svg" alt="streak"></picture>
 </p>
 <p align="center">
