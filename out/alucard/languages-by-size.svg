@@ -7,7 +7,7 @@
   <text x="175" y="55" font-size="12" font-weight="600" fill="#1f1f1f" text-anchor="end">39%</text>
   <circle cx="24" cy="71" r="4" fill="#00ADD8"/>
   <text x="34" y="75" font-size="12" fill="#1f1f1f">Go</text>
-  <text x="175" y="75" font-size="12" font-weight="600" fill="#1f1f1f" text-anchor="end">28%</text>
+  <text x="175" y="75" font-size="12" font-weight="600" fill="#1f1f1f" text-anchor="end">27%</text>
   <circle cx="24" cy="91" r="4" fill="#3572A5"/>
   <text x="34" y="95" font-size="12" fill="#1f1f1f">Python</text>
   <text x="175" y="95" font-size="12" font-weight="600" fill="#1f1f1f" text-anchor="end">16%</text>
@@ -16,20 +16,20 @@
   <text x="175" y="115" font-size="12" font-weight="600" fill="#1f1f1f" text-anchor="end">5%</text>
   <circle cx="24" cy="131" r="4" fill="#ff3e00"/>
   <text x="34" y="135" font-size="12" fill="#1f1f1f">Svelte</text>
-  <text x="175" y="135" font-size="12" font-weight="600" fill="#1f1f1f" text-anchor="end">2%</text>
-  <circle cx="24" cy="151" r="4" fill="#dea584"/>
-  <text x="34" y="155" font-size="12" fill="#1f1f1f">Rust</text>
+  <text x="175" y="135" font-size="12" font-weight="600" fill="#1f1f1f" text-anchor="end">3%</text>
+  <circle cx="24" cy="151" r="4" fill="#A97BFF"/>
+  <text x="34" y="155" font-size="12" fill="#1f1f1f">Kotlin</text>
   <text x="175" y="155" font-size="12" font-weight="600" fill="#1f1f1f" text-anchor="end">1%</text>
   <circle cx="24" cy="171" r="4" fill="#6c664b"/>
   <text x="34" y="175" font-size="12" fill="#1f1f1f">Other</text>
   <text x="175" y="175" font-size="12" font-weight="600" fill="#1f1f1f" text-anchor="end">8%</text>
-  <path d="M255.00,54.00 A57.00,57.00 0 0 1 290.00,155.99 L278.95,141.78 A39.00,39.00 0 0 0 255.00,72.00 Z" fill="#f1e05a" stroke="#fffbeb" stroke-width="1.5"/>
-  <path d="M290.00,155.99 A57.00,57.00 0 0 1 204.60,137.63 L220.52,129.22 A39.00,39.00 0 0 0 278.95,141.78 Z" fill="#00ADD8" stroke="#fffbeb" stroke-width="1.5"/>
-  <path d="M204.60,137.63 A57.00,57.00 0 0 1 205.47,82.80 L221.11,91.70 A39.00,39.00 0 0 0 220.52,129.22 Z" fill="#3572A5" stroke="#fffbeb" stroke-width="1.5"/>
-  <path d="M205.47,82.80 A57.00,57.00 0 0 1 217.39,68.17 L229.27,81.69 A39.00,39.00 0 0 0 221.11,91.70 Z" fill="#e34c26" stroke="#fffbeb" stroke-width="1.5"/>
-  <path d="M217.39,68.17 A57.00,57.00 0 0 1 224.47,62.86 L234.11,78.06 A39.00,39.00 0 0 0 229.27,81.69 Z" fill="#ff3e00" stroke="#fffbeb" stroke-width="1.5"/>
-  <path d="M224.47,62.86 A57.00,57.00 0 0 1 228.38,60.60 L236.78,76.52 A39.00,39.00 0 0 0 234.11,78.06 Z" fill="#dea584" stroke="#fffbeb" stroke-width="1.5"/>
-  <path d="M228.38,60.60 A57.00,57.00 0 0 1 255.00,54.00 L255.00,72.00 A39.00,39.00 0 0 0 236.78,76.52 Z" fill="#6c664b" stroke="#fffbeb" stroke-width="1.5"/>
+  <path d="M255.00,54.00 A57.00,57.00 0 0 1 290.14,155.88 L279.04,141.71 A39.00,39.00 0 0 0 255.00,72.00 Z" fill="#f1e05a" stroke="#fffbeb" stroke-width="1.5"/>
+  <path d="M290.14,155.88 A57.00,57.00 0 0 1 205.29,138.89 L220.99,130.08 A39.00,39.00 0 0 0 279.04,141.71 Z" fill="#00ADD8" stroke="#fffbeb" stroke-width="1.5"/>
+  <path d="M205.29,138.89 A57.00,57.00 0 0 1 204.67,84.24 L220.57,92.69 A39.00,39.00 0 0 0 220.99,130.08 Z" fill="#3572A5" stroke="#fffbeb" stroke-width="1.5"/>
+  <path d="M204.67,84.24 A57.00,57.00 0 0 1 215.99,69.44 L228.31,82.56 A39.00,39.00 0 0 0 220.57,92.69 Z" fill="#e34c26" stroke="#fffbeb" stroke-width="1.5"/>
+  <path d="M215.99,69.44 A57.00,57.00 0 0 1 223.20,63.70 L233.24,78.63 A39.00,39.00 0 0 0 228.31,82.56 Z" fill="#ff3e00" stroke="#fffbeb" stroke-width="1.5"/>
+  <path d="M223.20,63.70 A57.00,57.00 0 0 1 227.29,61.19 L236.04,76.92 A39.00,39.00 0 0 0 233.24,78.63 Z" fill="#A97BFF" stroke="#fffbeb" stroke-width="1.5"/>
+  <path d="M227.29,61.19 A57.00,57.00 0 0 1 255.00,54.00 L255.00,72.00 A39.00,39.00 0 0 0 236.04,76.92 Z" fill="#6c664b" stroke="#fffbeb" stroke-width="1.5"/>
   <text x="255" y="117" font-size="28" font-weight="700" fill="#644ac9" text-anchor="middle">51</text>
   <text x="255" y="131" font-size="10" fill="#1f1f1f" text-anchor="middle">MB of code</text>
 </svg>

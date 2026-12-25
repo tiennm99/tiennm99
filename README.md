@@ -79,6 +79,6 @@ _Just a developer who wants to be a magician_
 </p>
 </details>
 
-<p align="right"><sub>Cards by <a href="https://github.com/tiennm99/ghglance">ghglance</a>, updated 2026-12-24 12:05 (UTC+07:00)</sub></p>
+<p align="right"><sub>Cards by <a href="https://github.com/tiennm99/ghglance">ghglance</a>, updated 2026-12-25 11:53 (UTC+07:00)</sub></p>
 
 [^names]: Where it is taken, as on GitHub, I am `tiennm99` or `tienthieusac` (_Tiên Thiếu Sắc_): _Tiên_ is _Tiến_ missing its accent, a play on [Nguyễn Tuân](https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Tu%C3%A2n)'s pen name _Tuấn Thừa Sắc_.
