@@ -9,10 +9,10 @@
   <circle cx="29" cy="71" r="4" fill="#00ADD8"/>
   <text x="39" y="75" font-size="12" fill="#f8f8f2">genshin-repository</text>
   <text x="320" y="75" font-size="12" font-weight="600" fill="#f8f8f2" text-anchor="end">6 ★</text>
-  <rect x="20" y="82" width="40.00" height="17" rx="3" fill="#484160"/>
+  <rect x="20" y="82" width="60.00" height="17" rx="3" fill="#484160"/>
   <circle cx="29" cy="91" r="4" fill="#3572A5"/>
   <text x="39" y="95" font-size="12" fill="#f8f8f2">cheahjs-free-llm-api-resources</text>
-  <text x="320" y="95" font-size="12" font-weight="600" fill="#f8f8f2" text-anchor="end">2 ★</text>
+  <text x="320" y="95" font-size="12" font-weight="600" fill="#f8f8f2" text-anchor="end">3 ★</text>
   <rect x="20" y="102" width="40.00" height="17" rx="3" fill="#484160"/>
   <circle cx="29" cy="111" r="4" fill="#f1e05a"/>
   <text x="39" y="115" font-size="12" fill="#f8f8f2">penny-pincher-provider</text>

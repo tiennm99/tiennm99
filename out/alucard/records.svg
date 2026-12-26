@@ -5,10 +5,10 @@
   <text x="56" y="70" font-size="28" font-weight="700" fill="#644ac9" text-anchor="middle">500</text>
   <text x="56" y="92" font-size="12" fill="#1f1f1f" text-anchor="middle">Best day</text>
   <text x="56" y="110" font-size="10" fill="#1f1f1f" text-anchor="middle">Nov 17, 2026</text>
-  <text x="169" y="70" font-size="28" font-weight="700" fill="#644ac9" text-anchor="middle">1,141</text>
+  <text x="169" y="70" font-size="28" font-weight="700" fill="#644ac9" text-anchor="middle">1,142</text>
   <text x="169" y="92" font-size="12" fill="#1f1f1f" text-anchor="middle">Best week</text>
   <text x="169" y="110" font-size="10" fill="#1f1f1f" text-anchor="middle">from Nov 16, 2026</text>
-  <text x="282" y="70" font-size="28" font-weight="700" fill="#644ac9" text-anchor="middle">3,547</text>
+  <text x="282" y="70" font-size="28" font-weight="700" fill="#644ac9" text-anchor="middle">3,548</text>
   <text x="282" y="92" font-size="12" fill="#1f1f1f" text-anchor="middle">Best month</text>
   <text x="282" y="110" font-size="10" fill="#1f1f1f" text-anchor="middle">Nov 2026</text>
   <rect x="18" y="169.15" width="5" height="2.85" rx="1" fill="#c1b4dd"/>
@@ -19,38 +19,38 @@
   <rect x="48" y="167.22" width="5" height="4.78" rx="1" fill="#c1b4dd"/>
   <rect x="54" y="126.00" width="5" height="46.00" rx="1" fill="#a3144d"/>
   <rect x="60" y="162.98" width="5" height="9.02" rx="1" fill="#c1b4dd"/>
-  <rect x="66" y="147.62" width="5" height="24.38" rx="1" fill="#c1b4dd"/>
+  <rect x="66" y="147.53" width="5" height="24.47" rx="1" fill="#c1b4dd"/>
   <rect x="72" y="159.12" width="5" height="12.88" rx="1" fill="#c1b4dd"/>
   <rect x="78" y="164.27" width="5" height="7.73" rx="1" fill="#c1b4dd"/>
   <rect x="84" y="170.00" width="5" height="2.00" rx="1" fill="#c1b4dd"/>
   <rect x="90" y="160.32" width="5" height="11.68" rx="1" fill="#c1b4dd"/>
   <text x="56" y="188" font-size="10" fill="#1f1f1f" text-anchor="middle">typical day 6</text>
-  <rect x="131" y="150.51" width="5" height="21.49" rx="1" fill="#c1b4dd"/>
-  <rect x="137" y="161.48" width="5" height="10.52" rx="1" fill="#c1b4dd"/>
+  <rect x="131" y="150.09" width="5" height="21.91" rx="1" fill="#c1b4dd"/>
+  <rect x="137" y="161.49" width="5" height="10.51" rx="1" fill="#c1b4dd"/>
   <rect x="143" y="167.69" width="5" height="4.31" rx="1" fill="#c1b4dd"/>
-  <rect x="149" y="159.42" width="5" height="12.58" rx="1" fill="#c1b4dd"/>
-  <rect x="155" y="139.43" width="5" height="32.57" rx="1" fill="#c1b4dd"/>
-  <rect x="161" y="136.68" width="5" height="35.32" rx="1" fill="#c1b4dd"/>
-  <rect x="167" y="156.80" width="5" height="15.20" rx="1" fill="#c1b4dd"/>
+  <rect x="149" y="159.43" width="5" height="12.57" rx="1" fill="#c1b4dd"/>
+  <rect x="155" y="139.37" width="5" height="32.63" rx="1" fill="#c1b4dd"/>
+  <rect x="161" y="136.71" width="5" height="35.29" rx="1" fill="#c1b4dd"/>
+  <rect x="167" y="156.81" width="5" height="15.19" rx="1" fill="#c1b4dd"/>
   <rect x="173" y="126.00" width="5" height="46.00" rx="1" fill="#a3144d"/>
-  <rect x="179" y="135.03" width="5" height="36.97" rx="1" fill="#c1b4dd"/>
-  <rect x="185" y="150.03" width="5" height="21.97" rx="1" fill="#c1b4dd"/>
-  <rect x="191" y="150.19" width="5" height="21.81" rx="1" fill="#c1b4dd"/>
-  <rect x="197" y="152.61" width="5" height="19.39" rx="1" fill="#c1b4dd"/>
-  <rect x="203" y="145.67" width="5" height="26.33" rx="1" fill="#c1b4dd"/>
+  <rect x="179" y="135.06" width="5" height="36.94" rx="1" fill="#c1b4dd"/>
+  <rect x="185" y="150.05" width="5" height="21.95" rx="1" fill="#c1b4dd"/>
+  <rect x="191" y="150.17" width="5" height="21.83" rx="1" fill="#c1b4dd"/>
+  <rect x="197" y="152.63" width="5" height="19.37" rx="1" fill="#c1b4dd"/>
+  <rect x="203" y="141.75" width="5" height="30.25" rx="1" fill="#c1b4dd"/>
   <text x="169" y="188" font-size="10" fill="#1f1f1f" text-anchor="middle">typical week 14</text>
-  <rect x="244" y="169.02" width="5" height="2.98" rx="1" fill="#c1b4dd"/>
+  <rect x="244" y="168.97" width="5" height="3.03" rx="1" fill="#c1b4dd"/>
   <rect x="250" y="170.00" width="5" height="2.00" rx="1" fill="#c1b4dd"/>
   <rect x="256" y="169.47" width="5" height="2.53" rx="1" fill="#c1b4dd"/>
   <rect x="262" y="164.27" width="5" height="7.73" rx="1" fill="#c1b4dd"/>
-  <rect x="268" y="148.36" width="5" height="23.64" rx="1" fill="#c1b4dd"/>
-  <rect x="274" y="151.52" width="5" height="20.48" rx="1" fill="#c1b4dd"/>
+  <rect x="268" y="148.30" width="5" height="23.70" rx="1" fill="#c1b4dd"/>
+  <rect x="274" y="151.31" width="5" height="20.69" rx="1" fill="#c1b4dd"/>
   <rect x="280" y="163.88" width="5" height="8.12" rx="1" fill="#c1b4dd"/>
-  <rect x="286" y="158.36" width="5" height="13.64" rx="1" fill="#c1b4dd"/>
-  <rect x="292" y="162.34" width="5" height="9.66" rx="1" fill="#c1b4dd"/>
-  <rect x="298" y="162.14" width="5" height="9.86" rx="1" fill="#c1b4dd"/>
-  <rect x="304" y="151.00" width="5" height="21.00" rx="1" fill="#c1b4dd"/>
+  <rect x="286" y="158.18" width="5" height="13.82" rx="1" fill="#c1b4dd"/>
+  <rect x="292" y="162.26" width="5" height="9.74" rx="1" fill="#c1b4dd"/>
+  <rect x="298" y="162.02" width="5" height="9.98" rx="1" fill="#c1b4dd"/>
+  <rect x="304" y="150.97" width="5" height="21.03" rx="1" fill="#c1b4dd"/>
   <rect x="310" y="126.00" width="5" height="46.00" rx="1" fill="#a3144d"/>
-  <rect x="316" y="143.73" width="5" height="28.27" rx="1" fill="#c1b4dd"/>
+  <rect x="316" y="142.45" width="5" height="29.55" rx="1" fill="#c1b4dd"/>
   <text x="282" y="188" font-size="10" fill="#1f1f1f" text-anchor="middle">typical month 26</text>
 </svg>
