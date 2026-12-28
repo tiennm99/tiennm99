@@ -4,7 +4,7 @@
   <text x="320" y="30" font-size="10" fill="#f8f8f2" text-anchor="end">public · last 12 weeks</text>
   <circle cx="24" cy="51" r="4" fill="#f1e05a"/>
   <text x="34" y="55" font-size="12" fill="#f8f8f2">blog</text>
-  <rect x="186" y="54.00" width="6" height="1.00" fill="#bd93f9"/>
+  <rect x="186" y="53.93" width="6" height="1.07" fill="#bd93f9"/>
   <rect x="193" y="52.87" width="6" height="2.13" fill="#bd93f9"/>
   <rect x="200" y="54.00" width="6" height="1.00" fill="#bd93f9"/>
   <rect x="207" y="54.00" width="6" height="1.00" fill="#bd93f9"/>
@@ -37,8 +37,8 @@
   <rect x="186" y="94.00" width="6" height="1.00" fill="#4d4466"/>
   <rect x="193" y="94.00" width="6" height="1.00" fill="#4d4466"/>
   <rect x="200" y="94.00" width="6" height="1.00" fill="#4d4466"/>
-  <rect x="207" y="94.00" width="6" height="1.00" fill="#4d4466"/>
-  <rect x="214" y="83.00" width="6" height="12.00" fill="#bd93f9"/>
+  <rect x="207" y="83.00" width="6" height="12.00" fill="#bd93f9"/>
+  <rect x="214" y="94.00" width="6" height="1.00" fill="#bd93f9"/>
   <rect x="221" y="94.00" width="6" height="1.00" fill="#4d4466"/>
   <rect x="228" y="94.00" width="6" height="1.00" fill="#4d4466"/>
   <rect x="235" y="94.00" width="6" height="1.00" fill="#bd93f9"/>
@@ -55,17 +55,17 @@
   <rect x="207" y="114.00" width="6" height="1.00" fill="#4d4466"/>
   <rect x="214" y="114.00" width="6" height="1.00" fill="#4d4466"/>
   <rect x="221" y="114.00" width="6" height="1.00" fill="#4d4466"/>
-  <rect x="228" y="114.00" width="6" height="1.00" fill="#4d4466"/>
+  <rect x="228" y="114.00" width="6" height="1.00" fill="#bd93f9"/>
   <rect x="235" y="103.00" width="6" height="12.00" fill="#bd93f9"/>
-  <rect x="242" y="113.65" width="6" height="1.35" fill="#bd93f9"/>
+  <rect x="242" y="113.62" width="6" height="1.38" fill="#bd93f9"/>
   <rect x="249" y="114.00" width="6" height="1.00" fill="#bd93f9"/>
   <rect x="256" y="114.00" width="6" height="1.00" fill="#bd93f9"/>
-  <rect x="263" y="112.87" width="6" height="2.13" fill="#bd93f9"/>
+  <rect x="263" y="112.84" width="6" height="2.16" fill="#bd93f9"/>
   <text x="320" y="115" font-size="12" font-weight="600" fill="#f8f8f2" text-anchor="end">83</text>
   <circle cx="24" cy="131" r="4" fill="#00ADD8"/>
   <text x="34" y="135" font-size="12" fill="#f8f8f2">ghglance</text>
-  <rect x="186" y="132.00" width="6" height="3.00" fill="#bd93f9"/>
-  <rect x="193" y="134.00" width="6" height="1.00" fill="#bd93f9"/>
+  <rect x="186" y="131.50" width="6" height="3.50" fill="#bd93f9"/>
+  <rect x="193" y="134.00" width="6" height="1.00" fill="#4d4466"/>
   <rect x="200" y="123.00" width="6" height="12.00" fill="#bd93f9"/>
   <rect x="207" y="134.00" width="6" height="1.00" fill="#4d4466"/>
   <rect x="214" y="134.00" width="6" height="1.00" fill="#4d4466"/>
@@ -87,8 +87,8 @@
   <rect x="221" y="148.40" width="6" height="6.60" fill="#bd93f9"/>
   <rect x="228" y="154.00" width="6" height="1.00" fill="#bd93f9"/>
   <rect x="235" y="154.00" width="6" height="1.00" fill="#bd93f9"/>
-  <rect x="242" y="154.00" width="6" height="1.00" fill="#4d4466"/>
-  <rect x="249" y="153.80" width="6" height="1.20" fill="#bd93f9"/>
+  <rect x="242" y="154.00" width="6" height="1.00" fill="#bd93f9"/>
+  <rect x="249" y="154.00" width="6" height="1.00" fill="#bd93f9"/>
   <rect x="256" y="154.00" width="6" height="1.00" fill="#bd93f9"/>
   <rect x="263" y="149.00" width="6" height="6.00" fill="#bd93f9"/>
   <text x="320" y="155" font-size="12" font-weight="600" fill="#f8f8f2" text-anchor="end">51</text>
