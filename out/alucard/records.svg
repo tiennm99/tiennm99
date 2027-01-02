@@ -37,7 +37,7 @@
   <rect x="185" y="150.17" width="5" height="21.83" rx="1" fill="#c1b4dd"/>
   <rect x="191" y="152.50" width="5" height="19.50" rx="1" fill="#c1b4dd"/>
   <rect x="197" y="138.69" width="5" height="33.31" rx="1" fill="#c1b4dd"/>
-  <rect x="203" y="158.95" width="5" height="13.05" rx="1" fill="#c1b4dd"/>
+  <rect x="203" y="157.30" width="5" height="14.70" rx="1" fill="#c1b4dd"/>
   <text x="169" y="188" font-size="10" fill="#1f1f1f" text-anchor="middle">typical week 14</text>
   <rect x="244" y="170.00" width="5" height="2.00" rx="1" fill="#c1b4dd"/>
   <rect x="250" y="169.46" width="5" height="2.54" rx="1" fill="#c1b4dd"/>
@@ -50,7 +50,7 @@
   <rect x="292" y="161.97" width="5" height="10.03" rx="1" fill="#c1b4dd"/>
   <rect x="298" y="151.05" width="5" height="20.95" rx="1" fill="#c1b4dd"/>
   <rect x="304" y="126.00" width="5" height="46.00" rx="1" fill="#a3144d"/>
-  <rect x="310" y="137.46" width="5" height="34.54" rx="1" fill="#c1b4dd"/>
+  <rect x="310" y="137.43" width="5" height="34.57" rx="1" fill="#c1b4dd"/>
   <rect x="316" y="170.00" width="5" height="2.00" rx="1" fill="#c1b4dd"/>
   <text x="282" y="188" font-size="10" fill="#1f1f1f" text-anchor="middle">typical month 30</text>
 </svg>
